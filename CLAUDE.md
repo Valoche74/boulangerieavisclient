@@ -36,7 +36,7 @@ développeur : écris-lui en français simple.
   du 23/09) : fond clair `#F2F2F7`, surfaces blanches, Inter seule (servie par le site,
   `assets/polices/`) ; la couleur du commerce tient en 7 jetons (bloc `PERIFY_HABILLAGE`, le MÊME
   dans `card.html` et `index.html`, une entrée par métier ; Le Bap's en `#A04E27`, Falman en son
-  vert `#3A7A1E`, sinon l'orange Perify) — le commerce désigné (`?c=`, préfixe de carte) passe avant
+  vert `#3A7A1E`, sinon le vert Perify `#22C55E`) — le commerce désigné (`?c=`, préfixe de carte) passe avant
   le métier : jamais la couleur d'un commerce chez un autre. **« Vous » partout** (fin du mélange
   tu/vous). Contrastes mesurés ≥ 4,5:1 (`--marque-encre` pour la marque en texte, jamais `--marque`),
   texte ≥ 16 px, cibles ≥ 48 px, grilles en `minmax(0,1fr)` (jamais une colonne `auto` ou `1fr`
